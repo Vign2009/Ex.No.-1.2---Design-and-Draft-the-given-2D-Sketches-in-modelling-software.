@@ -15,8 +15,8 @@
  3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
  
  4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- <img width="881" height="655" alt="Screenshot 2026-12-07 110648" src="https://github.com/user-attachments/assets/b9b2dc5c-eca0-47e9-90c5-bac554c46298" />
- 
+  <img width="817" height="713" alt="Screenshot 2026-12-07 113909" src="https://github.com/user-attachments/assets/5d4a7608-3bd8-44ef-8054-d1ad12952043" />
+
  5.	Use inspect feature to measure the dimensions of sketch.
  
  6.	After finishing the sketch use finish sketch option to finalize the sketch.
@@ -29,7 +29,7 @@
  ## SKETCH
 
  ## OUTPUT
-  <img width="817" height="713" alt="Screenshot 2026-12-07 113909" src="https://github.com/user-attachments/assets/5d4a7608-3bd8-44ef-8054-d1ad12952043" />
+ <img width="881" height="655" alt="Screenshot 2026-12-07 110648" src="https://github.com/user-attachments/assets/b9b2dc5c-eca0-47e9-90c5-bac554c46298" />
 
  
  ## RESULT
